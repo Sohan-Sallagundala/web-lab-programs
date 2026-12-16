@@ -1,0 +1,50 @@
+body {
+  background-color: #f5f5dc;
+  font-family: Arial;
+}
+
+header {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+section {
+  background-color: lightblue;
+  color: darkblue;
+  padding: 15px;
+}
+
+article {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  margin: 10px;
+}
+
+aside {
+  background-color: lightyellow;
+  color: brown;
+  padding: 10px;
+}
+figure {
+  background-color: lightgreen;
+  color: darkgreen;
+  padding: 10px;
+  text-align: center;
+}
+
+table {
+  background-color: pink;
+  color: darkred;
+  padding: 10px;
+  margin: auto;
+}
+
+footer {
+  background-color: gray;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
